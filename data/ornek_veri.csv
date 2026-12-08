@@ -1,0 +1,7 @@
+tarih,urun_kodu,urun_adi,birim,agirlik_kg,islem_tipi,miktar_cuval,mevcut_stok
+2025-01-08,YEM-01,Sut Yemi,Cuval,50,SATIS,163,287
+2025-01-08,YEM-02,Besi Yemi,Cuval,50,SATIS,103,217
+2025-01-08,YEM-03,Buzagi,Cuval,50,SATIS,21,99
+2025-01-15,YEM-01,Sut Yemi,Cuval,50,SATIS,160,127
+2025-01-20,YEM-01,Sut Yemi,Cuval,50,TEDARIK,400,527
+2025-01-22,YEM-01,Sut Yemi,Cuval,50,SATIS,149,378
