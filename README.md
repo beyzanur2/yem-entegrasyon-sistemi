@@ -10,15 +10,15 @@ Mevcut prototip ve deneysel doğrulama aşamasında çalışma **üç aşamalı 
 LightGBM, Prophet ve aralıklı talep modelleriyle (Croston/SBA/TSB) desteklenen bu altyapı, n8n iş akışı otomasyonu ve Streamlit arayüzü üzerinden yerel işletmelerin stok tükenmesi ve atıl stok maliyetlerini en aza indirmeyi hedefler.
 
 ## Klasör Yapısı
-
 *Mevcut Dosyalar:*
-- `data/ornek_veri.csv` : Veri alanlarını göstermek için hazırlanmış **varsayımsal örnek kayıt kesiti** *(gerçek bir satış kaydı değildir; rapordaki Tablo 3 ile uyumludur)*.
+- `data/ornek_veri.csv` : Veri alanlarını göstermek için hazırlanmış **varsayımsal örnek kayıt kesiti** *(gerçek bir satış kaydı değildir; rapordaki Tablo 4 ile uyumludur)*.
+- `data/parametre_tablosu.csv` : Pilot bayiden alınan saha parametreleri tablosu *(rapordaki Tablo 2 ile uyumludur)*.
+- `data/haftalik_kayit.csv` : Bayiden alınan ileriye dönük haftalık saha kayıtları *(19.12.2026 tarihli 1. hafta kaydı eklendi)*.
 - `veri_sozlugu.md` : Sistemde kullanılan tabloların, alan adlarının, veri tiplerinin ve iş kurallarının tanımları.
 - `src/sentetik_veri_uretici.py` : Sentetik veri üretimi için iskelet betik *(geliştirme aşamasında)*.
 
 *Planlanan Dosyalar:*
 - `data/sentetik_veri_v1.csv` : Saha parametre tablosuna göre üretilecek 104 haftalık sentetik veri seti.
-- `data/haftalik_kayit.csv` : Bayiden alınacak ileriye dönük haftalık saha kayıtları.
 - `src/` : M5 veri seçimi, talep tahmini modelleri (AS1) ve stok simülasyonu (AS2) betikleri.
 
 ## Teknoloji Yığını
