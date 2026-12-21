@@ -18,7 +18,7 @@ LightGBM, Prophet ve aralıklı talep modelleriyle (Croston/SBA/TSB) desteklenen
 - `src/sentetik_veri_uretici.py` : Sentetik veri üretimi için iskelet betik *(geliştirme aşamasında)*.
 
 *Planlanan Dosyalar:*
-- `data/sentetik_veri_v1.csv` : Saha parametre tablosuna göre üretilecek 104 haftalık sentetik veri seti.
+- `data/sentetik_veri_v1.csv` : Saha parametre tablosuna göre üretilen 104 haftalık sentetik veri seti.
 - `src/` : M5 veri seçimi, talep tahmini modelleri (AS1) ve stok simülasyonu (AS2) betikleri.
 
 ## Teknoloji Yığını
