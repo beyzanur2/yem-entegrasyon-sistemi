@@ -1,0 +1,9 @@
+parametre,deger,birim,dayanagi
+Kis donemi satis/alim hacmi,1000,cuval/ay,Saha gorusmesi (Soru 10)
+Yaz donemi satis/alim hacmi,800,cuval/ay,Saha gorusmesi (Soru 11)
+YEM-01 (Sut Yemi) payi,50,yuzde (%),Saha gorusmesi (Soru 12) ve 1. hafta kaydi
+YEM-02 (Besi Yemi) payi,25,yuzde (%),Saha gorusmesi (Soru 12) ve 1. hafta kaydi
+YEM-03 (Buzagi Baslangic Yemi) payi,25,yuzde (%),Saha gorusmesi (Soru 12) ve 1. hafta kaydi
+Siparis verme sikligi,2,adet/ay,Saha gorusmesi (Soru 13)
+Tedarik suresi (Lead time),3-7,gun,Saha gorusmesi (Soru 13)
+Standart cuval agirligi,50,kg/cuval,Saha gorusmesi (standart bayi birimi)
