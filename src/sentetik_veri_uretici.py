@@ -1,3 +1,3 @@
-# Yem Entegrasyon Sistemi - Sentetik Veri Uretici Betik (AS2 Simulasyonu)
-# Saha parametrelerine dayali 104 haftalik sentetik talep ve stok serisi uretimi icin iskelet dosya.
-# Durum: Parametre tablosu tamamlandi, uretim kodu sonraki asamada eklenecektir.
+# Yem Entegrasyon Sistemi - Sentetik Veri Üretici Betik (AS2 Simülasyonu)
+# Saha parametrelerine dayalı 104 haftalık sentetik talep ve stok serisi üretimi için iskelet dosya.
+# Durum: İskelet aşamasında; parametre tablosu ve üretim kodu sonraki adımda eklenecektir.
