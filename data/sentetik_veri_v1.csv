@@ -1,0 +1,313 @@
+hafta,tarih,urun_kodu,urun_adi,birim,agirlik_kg,satilan_cuval,gelen_cuval,tedarik_suresi_gun,hafta_sonu_stok
+1,2024-12-28,YEM-01,Süt Yemi,Çuval,50,130,231,6,501
+1,2024-12-28,YEM-02,Besi Yemi,Çuval,50,75,115,4,240
+1,2024-12-28,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,47,115,5,268
+2,2025-01-04,YEM-01,Süt Yemi,Çuval,50,105,0,0,396
+2,2025-01-04,YEM-02,Besi Yemi,Çuval,50,0,0,0,240
+2,2025-01-04,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,57,0,0,211
+3,2025-01-11,YEM-01,Süt Yemi,Çuval,50,0,231,4,627
+3,2025-01-11,YEM-02,Besi Yemi,Çuval,50,52,115,6,303
+3,2025-01-11,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,57,115,5,269
+4,2025-01-18,YEM-01,Süt Yemi,Çuval,50,123,0,0,504
+4,2025-01-18,YEM-02,Besi Yemi,Çuval,50,54,0,0,249
+4,2025-01-18,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,57,0,0,212
+5,2025-01-25,YEM-01,Süt Yemi,Çuval,50,133,231,4,602
+5,2025-01-25,YEM-02,Besi Yemi,Çuval,50,45,115,6,319
+5,2025-01-25,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,67,115,5,260
+6,2025-02-01,YEM-01,Süt Yemi,Çuval,50,87,0,0,515
+6,2025-02-01,YEM-02,Besi Yemi,Çuval,50,42,0,0,277
+6,2025-02-01,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,60,0,0,200
+7,2025-02-08,YEM-01,Süt Yemi,Çuval,50,131,231,4,615
+7,2025-02-08,YEM-02,Besi Yemi,Çuval,50,0,115,6,392
+7,2025-02-08,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,55,115,7,260
+8,2025-02-15,YEM-01,Süt Yemi,Çuval,50,104,0,0,511
+8,2025-02-15,YEM-02,Besi Yemi,Çuval,50,69,0,0,323
+8,2025-02-15,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,61,0,0,199
+9,2025-02-22,YEM-01,Süt Yemi,Çuval,50,0,231,3,742
+9,2025-02-22,YEM-02,Besi Yemi,Çuval,50,53,115,3,385
+9,2025-02-22,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,68,115,6,246
+10,2025-03-01,YEM-01,Süt Yemi,Çuval,50,131,0,0,611
+10,2025-03-01,YEM-02,Besi Yemi,Çuval,50,65,0,0,320
+10,2025-03-01,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,60,0,0,186
+11,2025-03-08,YEM-01,Süt Yemi,Çuval,50,111,231,6,731
+11,2025-03-08,YEM-02,Besi Yemi,Çuval,50,52,115,7,383
+11,2025-03-08,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,61,115,5,240
+12,2025-03-15,YEM-01,Süt Yemi,Çuval,50,113,0,0,618
+12,2025-03-15,YEM-02,Besi Yemi,Çuval,50,48,0,0,335
+12,2025-03-15,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,240
+13,2025-03-22,YEM-01,Süt Yemi,Çuval,50,0,231,4,849
+13,2025-03-22,YEM-02,Besi Yemi,Çuval,50,47,115,7,403
+13,2025-03-22,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,68,115,3,287
+14,2025-03-29,YEM-01,Süt Yemi,Çuval,50,115,0,0,734
+14,2025-03-29,YEM-02,Besi Yemi,Çuval,50,48,0,0,355
+14,2025-03-29,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,287
+15,2025-04-05,YEM-01,Süt Yemi,Çuval,50,119,208,5,823
+15,2025-04-05,YEM-02,Besi Yemi,Çuval,50,57,104,6,402
+15,2025-04-05,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,63,104,6,328
+16,2025-04-12,YEM-01,Süt Yemi,Çuval,50,105,0,0,718
+16,2025-04-12,YEM-02,Besi Yemi,Çuval,50,62,0,0,340
+16,2025-04-12,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,44,0,0,284
+17,2025-04-19,YEM-01,Süt Yemi,Çuval,50,97,208,3,829
+17,2025-04-19,YEM-02,Besi Yemi,Çuval,50,24,104,3,420
+17,2025-04-19,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,55,104,7,333
+18,2025-04-26,YEM-01,Süt Yemi,Çuval,50,90,0,0,739
+18,2025-04-26,YEM-02,Besi Yemi,Çuval,50,46,0,0,374
+18,2025-04-26,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,45,0,0,288
+19,2025-05-03,YEM-01,Süt Yemi,Çuval,50,89,185,4,835
+19,2025-05-03,YEM-02,Besi Yemi,Çuval,50,42,92,4,424
+19,2025-05-03,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,45,92,3,335
+20,2025-05-10,YEM-01,Süt Yemi,Çuval,50,46,0,0,789
+20,2025-05-10,YEM-02,Besi Yemi,Çuval,50,59,0,0,365
+20,2025-05-10,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,44,0,0,291
+21,2025-05-17,YEM-01,Süt Yemi,Çuval,50,79,185,3,895
+21,2025-05-17,YEM-02,Besi Yemi,Çuval,50,51,92,7,406
+21,2025-05-17,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,92,3,383
+22,2025-05-24,YEM-01,Süt Yemi,Çuval,50,132,0,0,763
+22,2025-05-24,YEM-02,Besi Yemi,Çuval,50,42,0,0,364
+22,2025-05-24,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,383
+23,2025-05-31,YEM-01,Süt Yemi,Çuval,50,108,185,4,840
+23,2025-05-31,YEM-02,Besi Yemi,Çuval,50,50,92,5,406
+23,2025-05-31,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,23,92,3,452
+24,2025-06-07,YEM-01,Süt Yemi,Çuval,50,96,0,0,744
+24,2025-06-07,YEM-02,Besi Yemi,Çuval,50,32,0,0,374
+24,2025-06-07,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,452
+25,2025-06-14,YEM-01,Süt Yemi,Çuval,50,60,185,4,869
+25,2025-06-14,YEM-02,Besi Yemi,Çuval,50,0,92,3,466
+25,2025-06-14,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,47,92,6,497
+26,2025-06-21,YEM-01,Süt Yemi,Çuval,50,81,0,0,788
+26,2025-06-21,YEM-02,Besi Yemi,Çuval,50,38,0,0,428
+26,2025-06-21,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,43,0,0,454
+27,2025-06-28,YEM-01,Süt Yemi,Çuval,50,112,185,3,861
+27,2025-06-28,YEM-02,Besi Yemi,Çuval,50,52,92,5,468
+27,2025-06-28,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,56,92,5,490
+28,2025-07-05,YEM-01,Süt Yemi,Çuval,50,89,0,0,772
+28,2025-07-05,YEM-02,Besi Yemi,Çuval,50,28,0,0,440
+28,2025-07-05,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,33,0,0,457
+29,2025-07-12,YEM-01,Süt Yemi,Çuval,50,91,185,5,866
+29,2025-07-12,YEM-02,Besi Yemi,Çuval,50,67,92,3,465
+29,2025-07-12,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,47,92,7,502
+30,2025-07-19,YEM-01,Süt Yemi,Çuval,50,56,0,0,810
+30,2025-07-19,YEM-02,Besi Yemi,Çuval,50,38,0,0,427
+30,2025-07-19,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,42,0,0,460
+31,2025-07-26,YEM-01,Süt Yemi,Çuval,50,101,185,5,894
+31,2025-07-26,YEM-02,Besi Yemi,Çuval,50,0,92,3,519
+31,2025-07-26,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,45,92,6,507
+32,2025-08-02,YEM-01,Süt Yemi,Çuval,50,106,0,0,788
+32,2025-08-02,YEM-02,Besi Yemi,Çuval,50,42,0,0,477
+32,2025-08-02,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,53,0,0,454
+33,2025-08-09,YEM-01,Süt Yemi,Çuval,50,96,185,3,877
+33,2025-08-09,YEM-02,Besi Yemi,Çuval,50,34,92,4,535
+33,2025-08-09,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,55,92,4,491
+34,2025-08-16,YEM-01,Süt Yemi,Çuval,50,93,0,0,784
+34,2025-08-16,YEM-02,Besi Yemi,Çuval,50,37,0,0,498
+34,2025-08-16,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,58,0,0,433
+35,2025-08-23,YEM-01,Süt Yemi,Çuval,50,101,185,4,868
+35,2025-08-23,YEM-02,Besi Yemi,Çuval,50,81,92,7,509
+35,2025-08-23,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,46,92,6,479
+36,2025-08-30,YEM-01,Süt Yemi,Çuval,50,84,0,0,784
+36,2025-08-30,YEM-02,Besi Yemi,Çuval,50,37,0,0,472
+36,2025-08-30,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,41,0,0,438
+37,2025-09-06,YEM-01,Süt Yemi,Çuval,50,98,185,4,871
+37,2025-09-06,YEM-02,Besi Yemi,Çuval,50,28,92,7,536
+37,2025-09-06,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,45,92,7,485
+38,2025-09-13,YEM-01,Süt Yemi,Çuval,50,101,0,0,770
+38,2025-09-13,YEM-02,Besi Yemi,Çuval,50,61,0,0,475
+38,2025-09-13,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,485
+39,2025-09-20,YEM-01,Süt Yemi,Çuval,50,78,185,7,877
+39,2025-09-20,YEM-02,Besi Yemi,Çuval,50,40,92,4,527
+39,2025-09-20,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,54,92,6,523
+40,2025-09-27,YEM-01,Süt Yemi,Çuval,50,125,0,0,752
+40,2025-09-27,YEM-02,Besi Yemi,Çuval,50,0,0,0,527
+40,2025-09-27,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,39,0,0,484
+41,2025-10-04,YEM-01,Süt Yemi,Çuval,50,107,208,4,853
+41,2025-10-04,YEM-02,Besi Yemi,Çuval,50,57,104,7,574
+41,2025-10-04,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,36,104,7,552
+42,2025-10-11,YEM-01,Süt Yemi,Çuval,50,93,0,0,760
+42,2025-10-11,YEM-02,Besi Yemi,Çuval,50,56,0,0,518
+42,2025-10-11,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,60,0,0,492
+43,2025-10-18,YEM-01,Süt Yemi,Çuval,50,92,208,4,876
+43,2025-10-18,YEM-02,Besi Yemi,Çuval,50,63,104,7,559
+43,2025-10-18,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,48,104,4,548
+44,2025-10-25,YEM-01,Süt Yemi,Çuval,50,0,0,0,876
+44,2025-10-25,YEM-02,Besi Yemi,Çuval,50,57,0,0,502
+44,2025-10-25,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,72,0,0,476
+45,2025-11-01,YEM-01,Süt Yemi,Çuval,50,0,231,4,1107
+45,2025-11-01,YEM-02,Besi Yemi,Çuval,50,62,115,5,555
+45,2025-11-01,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,50,115,6,541
+46,2025-11-08,YEM-01,Süt Yemi,Çuval,50,164,0,0,943
+46,2025-11-08,YEM-02,Besi Yemi,Çuval,50,62,0,0,493
+46,2025-11-08,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,56,0,0,485
+47,2025-11-15,YEM-01,Süt Yemi,Çuval,50,102,231,6,1072
+47,2025-11-15,YEM-02,Besi Yemi,Çuval,50,0,115,7,608
+47,2025-11-15,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,43,115,5,557
+48,2025-11-22,YEM-01,Süt Yemi,Çuval,50,151,0,0,921
+48,2025-11-22,YEM-02,Besi Yemi,Çuval,50,46,0,0,562
+48,2025-11-22,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,80,0,0,477
+49,2025-11-29,YEM-01,Süt Yemi,Çuval,50,114,231,4,1038
+49,2025-11-29,YEM-02,Besi Yemi,Çuval,50,0,115,7,677
+49,2025-11-29,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,48,115,3,544
+50,2025-12-06,YEM-01,Süt Yemi,Çuval,50,102,0,0,936
+50,2025-12-06,YEM-02,Besi Yemi,Çuval,50,57,0,0,620
+50,2025-12-06,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,59,0,0,485
+51,2025-12-13,YEM-01,Süt Yemi,Çuval,50,141,231,7,1026
+51,2025-12-13,YEM-02,Besi Yemi,Çuval,50,0,115,5,735
+51,2025-12-13,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,67,115,3,533
+52,2025-12-20,YEM-01,Süt Yemi,Çuval,50,79,0,0,947
+52,2025-12-20,YEM-02,Besi Yemi,Çuval,50,0,0,0,735
+52,2025-12-20,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,533
+53,2025-12-27,YEM-01,Süt Yemi,Çuval,50,96,231,7,1082
+53,2025-12-27,YEM-02,Besi Yemi,Çuval,50,58,115,6,792
+53,2025-12-27,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,60,115,6,588
+54,2026-01-03,YEM-01,Süt Yemi,Çuval,50,74,0,0,1008
+54,2026-01-03,YEM-02,Besi Yemi,Çuval,50,52,0,0,740
+54,2026-01-03,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,66,0,0,522
+55,2026-01-10,YEM-01,Süt Yemi,Çuval,50,130,231,3,1109
+55,2026-01-10,YEM-02,Besi Yemi,Çuval,50,58,115,7,797
+55,2026-01-10,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,49,115,7,588
+56,2026-01-17,YEM-01,Süt Yemi,Çuval,50,136,0,0,973
+56,2026-01-17,YEM-02,Besi Yemi,Çuval,50,63,0,0,734
+56,2026-01-17,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,41,0,0,547
+57,2026-01-24,YEM-01,Süt Yemi,Çuval,50,106,231,3,1098
+57,2026-01-24,YEM-02,Besi Yemi,Çuval,50,0,115,4,849
+57,2026-01-24,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,115,7,662
+58,2026-01-31,YEM-01,Süt Yemi,Çuval,50,82,0,0,1016
+58,2026-01-31,YEM-02,Besi Yemi,Çuval,50,41,0,0,808
+58,2026-01-31,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,49,0,0,613
+59,2026-02-07,YEM-01,Süt Yemi,Çuval,50,110,231,7,1137
+59,2026-02-07,YEM-02,Besi Yemi,Çuval,50,49,115,5,874
+59,2026-02-07,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,115,7,728
+60,2026-02-14,YEM-01,Süt Yemi,Çuval,50,72,0,0,1065
+60,2026-02-14,YEM-02,Besi Yemi,Çuval,50,0,0,0,874
+60,2026-02-14,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,728
+61,2026-02-21,YEM-01,Süt Yemi,Çuval,50,134,231,7,1162
+61,2026-02-21,YEM-02,Besi Yemi,Çuval,50,70,115,6,919
+61,2026-02-21,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,53,115,6,790
+62,2026-02-28,YEM-01,Süt Yemi,Çuval,50,126,0,0,1036
+62,2026-02-28,YEM-02,Besi Yemi,Çuval,50,0,0,0,919
+62,2026-02-28,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,60,0,0,730
+63,2026-03-07,YEM-01,Süt Yemi,Çuval,50,115,231,7,1152
+63,2026-03-07,YEM-02,Besi Yemi,Çuval,50,84,115,5,950
+63,2026-03-07,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,62,115,3,783
+64,2026-03-14,YEM-01,Süt Yemi,Çuval,50,112,0,0,1040
+64,2026-03-14,YEM-02,Besi Yemi,Çuval,50,69,0,0,881
+64,2026-03-14,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,55,0,0,728
+65,2026-03-21,YEM-01,Süt Yemi,Çuval,50,84,231,4,1187
+65,2026-03-21,YEM-02,Besi Yemi,Çuval,50,0,115,6,996
+65,2026-03-21,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,52,115,3,791
+66,2026-03-28,YEM-01,Süt Yemi,Çuval,50,114,0,0,1073
+66,2026-03-28,YEM-02,Besi Yemi,Çuval,50,40,0,0,956
+66,2026-03-28,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,791
+67,2026-04-04,YEM-01,Süt Yemi,Çuval,50,118,208,5,1163
+67,2026-04-04,YEM-02,Besi Yemi,Çuval,50,60,104,4,1000
+67,2026-04-04,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,53,104,4,842
+68,2026-04-11,YEM-01,Süt Yemi,Çuval,50,128,0,0,1035
+68,2026-04-11,YEM-02,Besi Yemi,Çuval,50,47,0,0,953
+68,2026-04-11,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,842
+69,2026-04-18,YEM-01,Süt Yemi,Çuval,50,127,208,7,1116
+69,2026-04-18,YEM-02,Besi Yemi,Çuval,50,48,104,3,1009
+69,2026-04-18,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,104,4,946
+70,2026-04-25,YEM-01,Süt Yemi,Çuval,50,111,0,0,1005
+70,2026-04-25,YEM-02,Besi Yemi,Çuval,50,71,0,0,938
+70,2026-04-25,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,68,0,0,878
+71,2026-05-02,YEM-01,Süt Yemi,Çuval,50,103,185,4,1087
+71,2026-05-02,YEM-02,Besi Yemi,Çuval,50,40,92,3,990
+71,2026-05-02,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,38,92,7,932
+72,2026-05-09,YEM-01,Süt Yemi,Çuval,50,111,0,0,976
+72,2026-05-09,YEM-02,Besi Yemi,Çuval,50,60,0,0,930
+72,2026-05-09,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,932
+73,2026-05-16,YEM-01,Süt Yemi,Çuval,50,115,185,4,1046
+73,2026-05-16,YEM-02,Besi Yemi,Çuval,50,45,92,4,977
+73,2026-05-16,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,43,92,6,981
+74,2026-05-23,YEM-01,Süt Yemi,Çuval,50,110,0,0,936
+74,2026-05-23,YEM-02,Besi Yemi,Çuval,50,0,0,0,977
+74,2026-05-23,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,59,0,0,922
+75,2026-05-30,YEM-01,Süt Yemi,Çuval,50,108,185,5,1013
+75,2026-05-30,YEM-02,Besi Yemi,Çuval,50,61,92,6,1008
+75,2026-05-30,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,92,5,1014
+76,2026-06-06,YEM-01,Süt Yemi,Çuval,50,115,0,0,898
+76,2026-06-06,YEM-02,Besi Yemi,Çuval,50,54,0,0,954
+76,2026-06-06,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,45,0,0,969
+77,2026-06-13,YEM-01,Süt Yemi,Çuval,50,92,185,4,991
+77,2026-06-13,YEM-02,Besi Yemi,Çuval,50,0,92,6,1046
+77,2026-06-13,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,53,92,7,1008
+78,2026-06-20,YEM-01,Süt Yemi,Çuval,50,113,0,0,878
+78,2026-06-20,YEM-02,Besi Yemi,Çuval,50,32,0,0,1014
+78,2026-06-20,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1008
+79,2026-06-27,YEM-01,Süt Yemi,Çuval,50,59,185,3,1004
+79,2026-06-27,YEM-02,Besi Yemi,Çuval,50,60,92,6,1046
+79,2026-06-27,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,65,92,3,1035
+80,2026-07-04,YEM-01,Süt Yemi,Çuval,50,86,0,0,918
+80,2026-07-04,YEM-02,Besi Yemi,Çuval,50,38,0,0,1008
+80,2026-07-04,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1035
+81,2026-07-11,YEM-01,Süt Yemi,Çuval,50,82,185,3,1021
+81,2026-07-11,YEM-02,Besi Yemi,Çuval,50,46,92,6,1054
+81,2026-07-11,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,25,92,7,1102
+82,2026-07-18,YEM-01,Süt Yemi,Çuval,50,128,0,0,893
+82,2026-07-18,YEM-02,Besi Yemi,Çuval,50,44,0,0,1010
+82,2026-07-18,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1102
+83,2026-07-25,YEM-01,Süt Yemi,Çuval,50,0,185,7,1078
+83,2026-07-25,YEM-02,Besi Yemi,Çuval,50,39,92,6,1063
+83,2026-07-25,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,51,92,4,1143
+84,2026-08-01,YEM-01,Süt Yemi,Çuval,50,87,0,0,991
+84,2026-08-01,YEM-02,Besi Yemi,Çuval,50,0,0,0,1063
+84,2026-08-01,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1143
+85,2026-08-08,YEM-01,Süt Yemi,Çuval,50,94,185,5,1082
+85,2026-08-08,YEM-02,Besi Yemi,Çuval,50,45,92,5,1110
+85,2026-08-08,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,37,92,5,1198
+86,2026-08-15,YEM-01,Süt Yemi,Çuval,50,78,0,0,1004
+86,2026-08-15,YEM-02,Besi Yemi,Çuval,50,51,0,0,1059
+86,2026-08-15,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,46,0,0,1152
+87,2026-08-22,YEM-01,Süt Yemi,Çuval,50,76,185,3,1113
+87,2026-08-22,YEM-02,Besi Yemi,Çuval,50,58,92,6,1093
+87,2026-08-22,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,92,4,1244
+88,2026-08-29,YEM-01,Süt Yemi,Çuval,50,68,0,0,1045
+88,2026-08-29,YEM-02,Besi Yemi,Çuval,50,42,0,0,1051
+88,2026-08-29,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1244
+89,2026-09-05,YEM-01,Süt Yemi,Çuval,50,121,185,3,1109
+89,2026-09-05,YEM-02,Besi Yemi,Çuval,50,28,92,6,1115
+89,2026-09-05,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,54,92,7,1282
+90,2026-09-12,YEM-01,Süt Yemi,Çuval,50,88,0,0,1021
+90,2026-09-12,YEM-02,Besi Yemi,Çuval,50,25,0,0,1090
+90,2026-09-12,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1282
+91,2026-09-19,YEM-01,Süt Yemi,Çuval,50,46,185,3,1160
+91,2026-09-19,YEM-02,Besi Yemi,Çuval,50,52,92,6,1130
+91,2026-09-19,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,46,92,4,1328
+92,2026-09-26,YEM-01,Süt Yemi,Çuval,50,100,0,0,1060
+92,2026-09-26,YEM-02,Besi Yemi,Çuval,50,48,0,0,1082
+92,2026-09-26,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,62,0,0,1266
+93,2026-10-03,YEM-01,Süt Yemi,Çuval,50,92,208,7,1176
+93,2026-10-03,YEM-02,Besi Yemi,Çuval,50,41,104,5,1145
+93,2026-10-03,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,104,6,1370
+94,2026-10-10,YEM-01,Süt Yemi,Çuval,50,72,0,0,1104
+94,2026-10-10,YEM-02,Besi Yemi,Çuval,50,60,0,0,1085
+94,2026-10-10,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1370
+95,2026-10-17,YEM-01,Süt Yemi,Çuval,50,67,208,6,1245
+95,2026-10-17,YEM-02,Besi Yemi,Çuval,50,64,104,4,1125
+95,2026-10-17,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,62,104,4,1412
+96,2026-10-24,YEM-01,Süt Yemi,Çuval,50,91,0,0,1154
+96,2026-10-24,YEM-02,Besi Yemi,Çuval,50,57,0,0,1068
+96,2026-10-24,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,66,0,0,1346
+97,2026-10-31,YEM-01,Süt Yemi,Çuval,50,107,208,5,1255
+97,2026-10-31,YEM-02,Besi Yemi,Çuval,50,52,104,6,1120
+97,2026-10-31,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,64,104,3,1386
+98,2026-11-07,YEM-01,Süt Yemi,Çuval,50,121,0,0,1134
+98,2026-11-07,YEM-02,Besi Yemi,Çuval,50,52,0,0,1068
+98,2026-11-07,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1386
+99,2026-11-14,YEM-01,Süt Yemi,Çuval,50,105,231,7,1260
+99,2026-11-14,YEM-02,Besi Yemi,Çuval,50,67,115,4,1116
+99,2026-11-14,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,38,115,4,1463
+100,2026-11-21,YEM-01,Süt Yemi,Çuval,50,99,0,0,1161
+100,2026-11-21,YEM-02,Besi Yemi,Çuval,50,31,0,0,1085
+100,2026-11-21,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,39,0,0,1424
+101,2026-11-28,YEM-01,Süt Yemi,Çuval,50,115,231,3,1277
+101,2026-11-28,YEM-02,Besi Yemi,Çuval,50,60,115,4,1140
+101,2026-11-28,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,66,115,5,1473
+102,2026-12-05,YEM-01,Süt Yemi,Çuval,50,136,0,0,1141
+102,2026-12-05,YEM-02,Besi Yemi,Çuval,50,70,0,0,1070
+102,2026-12-05,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,77,0,0,1396
+103,2026-12-12,YEM-01,Süt Yemi,Çuval,50,114,231,5,1258
+103,2026-12-12,YEM-02,Besi Yemi,Çuval,50,67,115,3,1118
+103,2026-12-12,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,47,115,6,1464
+104,2026-12-19,YEM-01,Süt Yemi,Çuval,50,107,0,0,1151
+104,2026-12-19,YEM-02,Besi Yemi,Çuval,50,67,0,0,1051
+104,2026-12-19,YEM-03,Buzağı Başlangıç Yemi,Çuval,50,0,0,0,1464
